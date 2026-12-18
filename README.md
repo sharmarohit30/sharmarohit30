@@ -1,18 +1,18 @@
 # Hi, I'm Rohit Sharma
 
-I build computer vision and data analysis tools in Python. Explore a live image editor or follow a sales analysis from a plain-English question to the SQL behind the answer.
+I'm a final-year computer science student at JECRC University in Jaipur, studying AI and machine learning. I work mostly in Python. My two main projects started with questions I wanted to answer for myself.
 
-## Featured projects
+[Portfolio](https://sharmarohit30.github.io/rohit-portfolio/) · [Project walkthroughs](https://sharmarohit30.github.io/rohit-portfolio/#architecture)
 
 ### [Vision Studio](https://github.com/sharmarohit30/vision-studio)
 
-Upload a photo to classify it, find objects or change the background. [Try the live demo](https://sharmarohit30.github.io/vision-studio/) with a street photo to see how the detector separates people and vehicles.
+How well can a browser separate a person from a busy street? I built [a photo editor](https://sharmarohit30.github.io/vision-studio/) where you can compare the original image with a mask, change the background and check the edges.
 
 I fine-tuned a pet breed classifier that reached **89.86% top-1 accuracy** on 3,669 Oxford-IIIT Pet test images. That score applies to the [evaluated checkpoint](https://github.com/sharmarohit30/vision-studio/blob/main/results/oxford-pets-test.json). The browser demo uses separate pretrained models.
 
 ### [Data Analyst AI Agent](https://github.com/sharmarohit30/data-analyst-ai-agent)
 
-Ask a question about a CSV or Excel file and inspect the chart, result table and SQL behind the answer. I built the app with FastAPI and DuckDB.
+Which category earned the most revenue? My FastAPI app shows the result alongside the DuckDB query that calculated it, so you can check the grouping and totals yourself.
 
 [Try the sales walkthrough](https://github.com/sharmarohit30/data-analyst-ai-agent#try-the-sales-demo) to compare revenue across four categories using sample data. Demo mode runs locally without an API key.
 
